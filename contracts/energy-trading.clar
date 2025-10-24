@@ -165,7 +165,7 @@
 
 ;; Read-only functions
 (define-read-only (get-producer (producer principal))
-  (map-get? { producer: producer })
+  (map-get? producers { producer: producer })
 )
 
 (define-read-only (get-consumer (consumer principal))
